@@ -1,0 +1,6 @@
+{
+  "name": "BloodLink",
+  "description": "A modern and premium Blood Donation Management System connecting donors, receivers, and administrators in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
